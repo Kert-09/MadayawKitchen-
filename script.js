@@ -1,7 +1,7 @@
 const menuItems = [
     {
         id: "Boneless Crispy Pata",
-        name: "Bonesless Crispy Pata",
+        name: "Boneless Crispy Pata",
         category: "The Filipino Canon",
         description: "Golden, crispy pork skin with tender, juicy meat, served with a savory soy-vinegar.",
         price: 695,
